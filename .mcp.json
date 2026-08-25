@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "socialdata": {
+      "type": "http",
+      "url": "https://api.socialdata.tools/mcp",
+      "headers": {
+        "Authorization": "Bearer ${SOCIALDATA_API_KEY}"
+      }
+    }
+  }
+}
